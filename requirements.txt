@@ -1,0 +1,2 @@
+# Only needed for send_test_payment.py; the monitor itself is stdlib-only.
+stellar-sdk>=9.0
